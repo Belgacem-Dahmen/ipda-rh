@@ -1,0 +1,16 @@
+# Dependencies
+node_modules/
+
+# Build output
+dist/
+build/
+
+# Env files
+.env
+.env.*.local
+
+# Logs
+*.log
+
+# Editor
+*.tsbuildinfo
